@@ -1,2 +1,4 @@
 /flower_shop.db
 /.venv
+__pycache__/
+*.pyc
