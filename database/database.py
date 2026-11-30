@@ -156,7 +156,8 @@ def add_default_data():
         "Подарочные наборы"
     ]
 
-    for category in categories:cursor.execute("""
+    for category in categories:
+        cursor.execute("""
             INSERT OR IGNORE INTO categories (name)
             VALUES (?)
         """, (category,))

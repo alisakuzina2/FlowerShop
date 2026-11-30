@@ -1,5 +1,4 @@
 import tkinter as tk
-from tkinter import ttk
 
 class FlowerShopApp:
     def __init__(self, root):
@@ -159,228 +158,226 @@ class FlowerShopApp:
             pady=20
         )
 
-# ==========================================
-# ТОВАРЫ
-# ==========================================
+    # ==========================================
+    # ТОВАРЫ
+    # ==========================================
 
-def show_products(self):
+    def show_products(self):
 
-    self.clear_content()
+        self.clear_content()
 
-    title = tk.Label(
-        self.content_frame,
-        text="🌹 Товары",
-        bg="#fff9fb",
-        fg="#5a3040",
-        font=("Arial", 24, "bold")
-    )
+        title = tk.Label(
+            self.content_frame,
+            text="🌹 Товары",
+            bg="#fff9fb",
+            fg="#5a3040",
+            font=("Arial", 24, "bold")
+        )
 
-    title.pack(
-        pady=30
-    )
+        title.pack(
+            pady=30
+        )
 
-    message = tk.Label(
-        self.content_frame,
-        text="Здесь будет каталог цветов и товаров.",
-        bg="#fff9fb",
-        font=("Arial", 14)
-    )
+        message = tk.Label(
+            self.content_frame,
+            text="Здесь будет каталог цветов и товаров.",
+            bg="#fff9fb",
+            font=("Arial", 14)
+        )
 
-    message.pack()
+        message.pack()
 
-# ==========================================
-# КЛИЕНТЫ
-# ==========================================
+    # ==========================================
+    # КЛИЕНТЫ
+    # ==========================================
 
-def show_clients(self):
+    def show_clients(self):
 
-    self.clear_content()
+        self.clear_content()
 
-    title = tk.Label(
-        self.content_frame,
-        text="👤 Клиенты",
-        bg="#fff9fb",
-        fg="#5a3040",
-        font=("Arial", 24, "bold")
-    )
+        title = tk.Label(
+            self.content_frame,
+            text="👤 Клиенты",
+            bg="#fff9fb",
+            fg="#5a3040",
+            font=("Arial", 24, "bold")
+        )
 
-    title.pack(
-        pady=30
-    )
+        title.pack(
+            pady=30
+        )
 
-    message = tk.Label(
-        self.content_frame,
-        text="Здесь будет база клиентов.",
-        bg="#fff9fb",
-        font=("Arial", 14)
-    )
+        message = tk.Label(
+            self.content_frame,
+            text="Здесь будет база клиентов.",
+            bg="#fff9fb",
+            font=("Arial", 14)
+        )
 
-    message.pack()
+        message.pack()
 
-#====================
-# ЗАКАЗЫ
-# ==========================================
+    # ==========================================
+    # ЗАКАЗЫ
+    # ==========================================
 
-def show_orders(self):
+    def show_orders(self):
 
-    self.clear_content()
+        self.clear_content()
 
-    title = tk.Label(
-        self.content_frame,
-        text="🛒 Заказы",
-        bg="#fff9fb",
-        fg="#5a3040",
-        font=("Arial", 24, "bold")
-    )
+        title = tk.Label(
+            self.content_frame,
+            text="🛒 Заказы",
+            bg="#fff9fb",
+            fg="#5a3040",
+            font=("Arial", 24, "bold")
+        )
 
-    title.pack(
-        pady=30
-    )
+        title.pack(
+            pady=30
+        )
 
-    message = tk.Label(
-        self.content_frame,
-        text="Здесь будет управление заказами.",
-        bg="#fff9fb",
-        font=("Arial", 14)
-    )
+        message = tk.Label(
+            self.content_frame,
+            text="Здесь будет управление заказами.",
+            bg="#fff9fb",
+            font=("Arial", 14)
+        )
 
-    message.pack()
+        message.pack()
 
-# ==========================================
-# ПОСТАВЩИКИ
-# ==========================================
+    # ==========================================
+    # ПОСТАВЩИКИ
+    # ==========================================
 
-def show_suppliers(self):
+    def show_suppliers(self):
 
-    self.clear_content()
+        self.clear_content()
 
-    title = tk.Label(
-        self.content_frame,
-        text="🚚 Поставщики",
-        bg="#fff9fb",
-        fg="#5a3040",
-        font=("Arial", 24, "bold")
-    )
+        title = tk.Label(
+            self.content_frame,
+            text="🚚 Поставщики",
+            bg="#fff9fb",
+            fg="#5a3040",
+            font=("Arial", 24, "bold")
+        )
 
-    title.pack(
-        pady=30
-    )
+        title.pack(
+            pady=30
+        )
 
-    message = tk.Label(
-        self.content_frame,
-        text="Здесь будет база поставщиков.",
-        bg="#fff9fb",
-        font=("Arial", 14)
-    )
+        message = tk.Label(
+            self.content_frame,
+            text="Здесь будет база поставщиков.",
+            bg="#fff9fb",
+            font=("Arial", 14)
+        )
 
-    message.pack()
+        message.pack()
 
-# ==========================================
-# СОТРУДНИКИ
-# ==========================================
+    # ==========================================
+    # СОТРУДНИКИ
+    # ==========================================
 
-def show_employees(self):
+    def show_employees(self):
 
-    self.clear_content()
+        self.clear_content()
 
-    title = tk.Label(
-        self.content_frame,
-        text="👨‍💼 Сотрудники",
-        bg="#fff9fb",
-        fg="#5a3040",
-        font=("Arial", 24, "bold")
-    )
+        title = tk.Label(
+            self.content_frame,
+            text="👨‍💼 Сотрудники",
+            bg="#fff9fb",
+            fg="#5a3040",
+            font=("Arial", 24, "bold")
+        )
 
-    title.pack(
-        pady=30
-    )
+        title.pack(
+            pady=30
+        )
 
-    message = tk.Label(
-        self.content_frame,
-        text="Здесь будет база сотрудников.",
-        bg="#fff9fb",
-        font=("Arial", 14)
-    )
+        message = tk.Label(
+            self.content_frame,
+            text="Здесь будет база сотрудников.",
+            bg="#fff9fb",
+            font=("Arial", 14)
+        )
 
-    message.pack()
+        message.pack()
 
-# ==========================================
-# ПОИСК
-# ==========================================
+    # ==========================================
+    # ПОИСК
+    # ==========================================
 
-def show_search(self):
+    def show_search(self):
 
-    self.clear_content()
+        self.clear_content()
 
-    title = tk.Label(
-        self.content_frame,
-        text="🔍 Поиск",
-        bg="#fff9fb",
-        fg="#5a3040",
-        font=("Arial", 24, "bold")
-    )
+        title = tk.Label(
+            self.content_frame,
+            text="🔍 Поиск",
+            bg="#fff9fb",
+            fg="#5a3040",
+            font=("Arial", 24, "bold")
+        )
 
-    title.pack(
-        pady=30
-    )
+        title.pack(
+            pady=30
+        )
 
-    message = tk.Label(
-        self.content_frame,
-        text="Здесь будет расширенный поиск.",
-        bg="#fff9fb",
-        font=("Arial", 14)
-    )
+        message = tk.Label(
+            self.content_frame,
+            text="Здесь будет расширенный поиск.",
+            bg="#fff9fb",
+            font=("Arial", 14)
+        )
 
-    message.pack()
+        message.pack()
 
-# ==========================================
-# ОТЧЁТЫ
-# ==========================================
+    # ==========================================
+    # ОТЧЁТЫ
+    # ==========================================
 
-def show_reports(self):
+    def show_reports(self):
 
-    self.clear_content()
+        self.clear_content()
 
-    title = tk.Label(
-        self.content_frame,
-        text="📊 Отчёты",
-        bg="#fff9fb",
-        fg="#5a3040",
-        font=("Arial", 24, "bold")
-    )
+        title = tk.Label(
+            self.content_frame,
+            text="📊 Отчёты",
+            bg="#fff9fb",
+            fg="#5a3040",
+            font=("Arial", 24, "bold")
+        )
 
-    title.pack(
-        pady=30
-    )
+        title.pack(
+            pady=30
+        )
 
-    message = tk.Label(
-        self.content_frame,
-        text="Здесь будет экспорт данных в Word и Excel.",
-        bg="#fff9fb",
-        font=("Arial", 14)
-    )
+        message = tk.Label(
+            self.content_frame,
+            text="Здесь будет экспорт данных в Word и Excel.",
+            bg="#fff9fb",
+            font=("Arial", 14)
+        )
 
-    message.pack()
+        message.pack()
 
-# ==========================================
-# ОЧИСТКА ПРАВОЙ ЧАСТИ
-# ==========================================
+    # ==========================================
+    # ОЧИСТКА ПРАВОЙ ЧАСТИ
+    # ==========================================
 
-def clear_content(self):
+    def clear_content(self):
 
-    for widget in self.content_frame.winfo_children():
-        widget.destroy()
+        for widget in self.content_frame.winfo_children():
+            widget.destroy()
 
-    # ==============================================
-    # ЗАПУСК ПРОГРАММЫ
-    # ==============================================
 
-    if __name__ == "__main__":
-        root = tk.Tk()
+# ==============================================
+# ЗАПУСК ПРОГРАММЫ
+# ==============================================
 
-        app = FlowerShopApp(root)
+if __name__ == "__main__":
+    root = tk.Tk()
 
-        root.mainloop()
+    app = FlowerShopApp(root)
 
-Flower_shop = FlowerShopApp()
-clear_content(Flower_shop)
+    root.mainloop()
